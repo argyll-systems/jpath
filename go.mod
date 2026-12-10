@@ -1,9 +1,9 @@
-module github.com/kode4food/jpath
+module github.com/argyll-systems/jpath
 
 go 1.27.0
 
 require (
-	github.com/kode4food/lru v0.0.0-20260718151352-0ac133042e5e
+	github.com/argyll-systems/lru v0.0.0-20261210090512-4e213e6b4e89
 	github.com/stretchr/testify v1.11.1
 )
 

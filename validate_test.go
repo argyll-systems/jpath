@@ -6,7 +6,7 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	"github.com/kode4food/jpath"
+	"github.com/argyll-systems/jpath"
 )
 
 func TestFunctionValidationPaths(t *testing.T) {

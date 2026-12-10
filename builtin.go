@@ -4,7 +4,7 @@ import (
 	"regexp"
 	"unicode/utf8"
 
-	"github.com/kode4food/lru"
+	"github.com/argyll-systems/lru"
 )
 
 type (

@@ -3,7 +3,7 @@ package jpath_test
 import (
 	"testing"
 
-	"github.com/kode4food/jpath"
+	"github.com/argyll-systems/jpath"
 )
 
 func TestPathSliceBounds(t *testing.T) {

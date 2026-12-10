@@ -4,7 +4,7 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/kode4food/jpath"
+	"github.com/argyll-systems/jpath"
 )
 
 func TestLogicalOptimization(t *testing.T) {

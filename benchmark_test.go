@@ -6,7 +6,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/kode4food/jpath"
+	"github.com/argyll-systems/jpath"
 )
 
 type benchmarkCase struct {
