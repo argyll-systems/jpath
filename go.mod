@@ -1,6 +1,6 @@
 module github.com/argyll-systems/jpath
 
-go 1.27.0
+go 1.27.4
 
 require (
 	github.com/argyll-systems/lru v0.0.0-20261210090512-4e213e6b4e89
