@@ -89,12 +89,12 @@ const (
 	OpGte = ">="
 )
 
-func (l *LiteralExpr) filterExpr() {}
+func (*LiteralExpr) filterExpr() {}
 
-func (p *PathValueExpr) filterExpr() {}
+func (*PathValueExpr) filterExpr() {}
 
-func (u *UnaryExpr) filterExpr() {}
+func (*UnaryExpr) filterExpr() {}
 
-func (b *BinaryExpr) filterExpr() {}
+func (*BinaryExpr) filterExpr() {}
 
-func (f *FuncExpr) filterExpr() {}
+func (*FuncExpr) filterExpr() {}

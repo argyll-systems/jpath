@@ -126,12 +126,12 @@ func (r *Registry) MustRegisterDefinition(name string, def *FunctionDefinition) 
 }
 
 // Parse parses a query string into a syntax tree
-func (r *Registry) Parse(query string) (*PathExpr, error) {
+func (*Registry) Parse(query string) (*PathExpr, error) {
 	return Parse(query)
 }
 
 // MustParse parses a query string or panics
-func (r *Registry) MustParse(query string) *PathExpr {
+func (*Registry) MustParse(query string) *PathExpr {
 	return MustParse(query)
 }
 
